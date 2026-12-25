@@ -40,8 +40,6 @@ python3 -m http.server 8000
 
 本仓库是从早期 Python + Tkinter 版本移植来的网页版；同源的另一份代码曾以 `forxinru` 为名存在，已于 2026-10-09 合并删除，本仓库是唯一保留版本。
 
-<!-- readme-skeleton: 顶部为统一骨架，其下为原文，未删减 -->
-
 ---
 
 
